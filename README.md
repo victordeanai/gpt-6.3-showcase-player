@@ -4,7 +4,7 @@ A curated, link-verified collection and interactive web player for **GPT-6.3 Ast
 
 ▶️ **Live Interactive Player (GitHub Pages):** https://victordeanai.github.io/gpt-6.3-showcase-player/
 
-> **Stats:** `31` curated showcases · `27` directly playable in the web player · Last verified `2026-12-13`
+> **Stats:** `59` curated showcases · `55` directly playable in the web player · Last verified `2026-12-13`
 
 ## Why a Showcase Player?
 
@@ -16,10 +16,11 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 
 ## Table of Contents
 
-- [🎮 Games (3)](#games)
-- [✨ Apps (4)](#apps)
-- [🌐 Websites (7)](#websites)
-- [🎬 Short Films (5)](#short-films)
+- [🎮 Games (9)](#games)
+- [✨ Apps (10)](#apps)
+- [🌐 Websites (8)](#websites)
+- [🎬 Short Films (6)](#short-films)
+- [🔥 X Viral (14)](#x-viral)
 - [📺 YouTube (6)](#youtube)
 - [🧩 Community (6)](#community)
 
@@ -32,6 +33,12 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **Abyss** | Peter Vidani (OpenAI) | `Playable Live` | Follow a real-time procedural 3D jellyfish with physically simulated motion through a living reef. | [Play Live](https://abyss-reef.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/abyss) · [Video](https://cdn.openai.com/devhub/showcase/abyss/abyss.webm) |
 | **Métro Paris** | Thomas Ricouard (OpenAI) | `Playable Live` | Take the controls of a train on any of the 16 Paris Métro lines, complete with live transit simulation and cab views. | [Play Live](https://metro-paris-simulator.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/metro-paris) · [Video](https://cdn.openai.com/devhub/showcase/metro-paris/cover-loop-9ebf233d61ce.webm) |
 | **The Bell Pond** | Thomas Guilcher-Trouche (OpenAI) | `Playable Live` | Turn mirrors across a serene pond to guide beams of sunlight and coax every lotus into bloom. | [Play Live](https://sun-garden-solstice-remix.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/the-bell-pond) · [Video](https://cdn.openai.com/devhub/showcase/the-bell-pond/cover-loop-f4bfd49dffa7.webm) |
+| **桃花源记 (Taohuayuan 3D World)** | 宝玉 (@dotey) | `Playable Live` | Interactive 3D Chinese literary world of Peach Blossom Spring rebuilt with GPT-6.3 Astra—complete with falling blossoms, swimming fish, grazing oxen, shepherd boy, and lakeside pavilion. | [Play Live](https://jimliu.github.io/taohuayuan/) · [Details](https://github.com/JimLiu/taohuayuan) · [Video](https://video.twimg.com/amplify_video/2131908161095221248/vid/avc1/1920x1080/h5GRyrENOmZLEkda.mp4?tag=29) |
+| **Slopwater (Underwater Browser Game)** | Theo - t3.gg (@theo) | `Playable Live` | A 3D game about exploring under the sea, made as a step up from the author's earlier “Fishslop” model test. It is live in the browser. (8,230 likes on X) | [Play Live](https://games.tslop.org/slopwater/) · [Details](https://x.com/theo/status/2131472985521607127) · [Video](https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4) |
+| **Blackrain: Last District** | Token Gremlin (@TokenGremlin) | `Playable Live` | I'm speechless. GPT-6.3 Astra built this game in 50 minutes, using 2% of the $200 Pro plan quota. A war-torn European city in the middle of a storm, burning… (6,887 likes on X) | [Play Live](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site) · [Details](https://x.com/TokenGremlin/status/2131546330287784256) · [Video](https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4) |
+| **Sudestada FPS** | Maximiliano Firtman (@maxifirtman) | `Playable Live` | 🔥 GPT-6.3 ASTRA ES EXCELENTE Ahora le pedí un FPS ultra realista ambientado en Buenos Aires. No mucho más. En 1 hora y 12 minutos hizo el juego y este… | [Play Live](https://sudestada.firt.chatgpt.site/) · [Details](https://x.com/maxifirtman/status/2131550554119655506) · [Video](https://video.twimg.com/amplify_video/2131549559415357441/vid/avc1/3840x2160/KKTVmtrI92aC9FIe.mp4) |
+| **Stillwater 3D Aquarium Simulation** | Derya Unutmaz, MD (@DeryaTR_) | `Playable Live` | I built a very cool 3D aquarium simulation game with OpenAI’s new GPT-6.3 Astra model! 🐠 You can customize your entire tank, care for Japanese finish, manage… | [Play Live](https://stillwater-aquarium.vercel.app/) · [Details](https://x.com/DeryaTR_/status/2131476340490580220) · [Video](https://video.twimg.com/amplify_video/2131475624170590208/vid/avc1/1920x1080/Itw-MKMo4OtzQryi.mp4) |
+| **Astraboy Sky Circuit** | fal (@fal) | `Playable Live` | GPT-6.3 Astra has some MAJOR upgrades when it comes to 3D modeling and game development. Codex with the fal MCP generated the concept art, 3D modeled, rigged… | [Play Live](https://astraboy-sky-circuit.vercel.app/) · [Details](https://x.com/fal/status/2131547952401309803) · [Video](https://video.twimg.com/ext_tw_video/2131547879193837568/pu/vid/avc1/1280x720/k3MboWHZNuwR-G64.mp4?tag=12) |
 
 ## Apps
 
@@ -41,6 +48,12 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **Mouthful** | Matias Castello (OpenAI) | `Playable Live` | Type any phrase and let five fuzzy yarn puppets perform it one syllable at a time on an adaptive keyboard. | [Play Live](https://mouthful.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/mouthful) · [Video](https://cdn.openai.com/devhub/showcase/mouthful/cover-loop-fab3e3be1f37.webm) |
 | **Moon Garden** | Katia Gil Guzman (OpenAI) | `Playable Live` | Turn an interactive crank to make a nocturnal moonlit garden unfold and bloom in real time. | [Play Live](https://moon-garden.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/moon-garden) · [Video](https://cdn.openai.com/devhub/showcase/moon-garden/cover-loop-ba62abc6aa30.webm) |
 | **Bay** | Matias Castello (OpenAI) | `Playable Live` | 3D interactive configurator to design and price modular shelving, sideboards, and media consoles for your space. | [Play Live](https://bay.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/bay) · [Video](https://cdn.openai.com/devhub/showcase/bay/cover-loop-ed533da5d100.webm) |
+| **630 Reusable C++ 3D Styles** | Peter Gostev (@petergostev) | `Playable Live` | I have created 630 re-usable styles for you to create C++ videos with GPT-6.3-Astra, explore the designs and point your agent to the repo Site: Repo: (1,026 likes on X) | [Play Live](https://cpp-3d-styles.petergostev.chatgpt.site/) · [Details](https://github.com/petergpt/cpp-3d-styles) · [Video](https://video.twimg.com/amplify_video/2131482538837188608/vid/avc1/3014x1714/1NpaA7G2yeU83O9x.mp4) |
+| **OpenShanshui (山水 3D Interactive)** | Derek Nee (@DerekNee) | `Playable Live` | gpt 6.3 astra + 🍌 3 just broke my brain. zero video models were used to make this. nano banana 3 painted 17 mountains, code scaled them to 570 real 3d peaks… | [Play Live](https://flowith-ai.github.io/OpenShanshui/examples/web/) · [Details](https://github.com/flowith-ai/OpenShanshui) · [Video](https://video.twimg.com/amplify_video/2131334357331972096/vid/avc1/2560x1072/mf2bXjkInB9FdycM.mp4) |
+| **Navigator Station (6.3 Astra 3D Scene)** | Fini.Yang (@FiniYang) | `Playable Live` | 🔥 6.3 Astra vs 4 Neon 我知道这对 Gemini 有点不公平了，但是没办法🤣 两家都是最高思考档位、同一段 Prompt、一气呵成单文件离线可玩： 上屏 GPT-6.3 Astra (max)：42 分 57 秒，636 KB，61.8 万面 下屏 Gemini 4 Neon… | [Play Live](https://lab.finiyang.com/#navigator-station) · [Details](https://x.com/FiniYang/status/2129492154401624361) · [Video](https://video.twimg.com/amplify_video/2129490707928719360/vid/avc1/1280x1568/7aN4kG1G_cBYJHAh.mp4) |
+| **Nano Banana Parallax Demo** | なゆえんじん (@nayuengin) | `Playable Live` | で、ここまで 6.3 Astraが優秀だと、やりたいよなぁ？ そう、最近話題の、 NanoBanana 3 との組み合わせ！ ってことで早速やってみました！ テーマは森の中をめぐるパララックスHTMLサイト！ 見てください。本当に美しいです。 | [Play Live](https://nayuengin.github.io/nano-banana-parallax-demo-astra/) · [Details](https://x.com/nayuengin/status/2131488846974210187) · [Video](https://video.twimg.com/amplify_video/2131488740619276288/vid/avc1/1280x720/aKZ-l-WmpTFkfUds.mp4) |
+| **Conway Hall 3D Interactive** | James O'Malley (@Psythor) | `Playable Live` | Okay so GPT 6.3 Astra is *unbelievable*. I gave it an hour on extra high mode to render a full 3D model of Conway Hall (a cool building in central London) and… | [Play Live](https://toys.jamesomalley.co.uk/conwayhall3d/) · [Details](https://x.com/Psythor/status/2131533997901517224) · [Video](https://video.twimg.com/amplify_video/2131533761971953666/vid/avc1/1280x720/Cmp_O_1l4tzAnFac.mp4?tag=14) |
+| **Punto de Vista (Interactive Experience)** | Maximiliano Firtman (@maxifirtman) | `Playable Live` | GPT-6.3 Astra: "Hacé un video que sorprenda a alguien que no cree que vos tengas algo distinto. Esmerate, es tu última oportunidad de convencer" 👉 MIRÁ EL… | [Play Live](https://punto-de-vista.firt.chatgpt.site) · [Details](https://x.com/maxifirtman/status/2131574080411161073) · [Video](https://video.twimg.com/amplify_video/2131571587165945856/vid/avc1/3840x2160/AUKyc9vvM_F3SYjo.mp4) |
 
 ## Websites
 
@@ -53,6 +66,7 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **Coffee Sheep** | Katia Gil Guzman (OpenAI) | `Playable Live` | Whimsical landing page for a countryside coffee shop where you meet sheep while sipping coffee. | [Play Live](https://coffee-sheep.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/coffee-sheep) · [Video](https://cdn.openai.com/devhub/showcase/coffee-sheep/cover-loop-ea96c5f08965.webm) |
 | **Lido Luna** | Katia Gil Guzman (OpenAI) | `Playable Live` | Open-air riviera cinema and bar landing page with interactive beanbag seating reservation. | [Play Live](https://lido-luna-riviera.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/lido-luna) · [Video](https://cdn.openai.com/devhub/showcase/lido-luna/cover-loop-9e407fcb64ef.webm) |
 | **The Plot Thickens** | Katia Gil Guzman (OpenAI) | `Playable Live` | Independent bookshop storefront where visitors can flip open and read the opening pages of each book. | [Play Live](https://the-plot-thickens.openai.chatgpt.site/) · [Details](https://developers.openai.com/showcase/the-plot-thickens) · [Video](https://cdn.openai.com/devhub/showcase/the-plot-thickens/cover-loop-765d9c58cce5.webm) |
+| **8 Blind Websites Design Showcase** | なゆえんじん (@nayuengin) | `Playable Live` | 6.3 Astraのウェブデザイン能力を知りたかったので、異なる8種類のウェブサイトを何も見ないでその場で出力してもらいました。 特に、3D表現や、シェーダー表現ありのオーディオビジュアライザーみたいなもの、図形を使ったもの、さらにはゲームというような、動的な美しい表現を作るのが本当に得意なやつだと感じました… | [Play Live](https://nayuengin.github.io/astra63-showcase/) · [Details](https://x.com/nayuengin/status/2131523629599068393) · [Video](https://video.twimg.com/amplify_video/2131523162789806080/vid/avc1/1920x1080/RQI2FIPkcX84vS_F.mp4) |
 
 ## Short Films
 
@@ -63,6 +77,26 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **The Little Door** | Eric Provencher (OpenAI) | `Direct Video` | Animated short film built with GPT-6.3 Astra and Codex telling the story of a little fish who outsmarts a shark. | [Watch](https://developers.openai.com/showcase/the-little-door) · [Video](https://cdn.openai.com/devhub/showcase/the-little-door/film-efd66a772a34.webm) |
 | **Vesper House** | Thomas Ricouard (OpenAI) | `Direct Video` | Atmospheric single-shot cinematic glide through a rain-streaked window, generated programmatically. | [Watch](https://developers.openai.com/showcase/vesper-house) · [Video](https://cdn.openai.com/devhub/showcase/vesper-house/film-8add4ed4b96b.webm) |
 | **Two Taps** | Chad Nelson (OpenAI) | `Direct Video` | Two farm robots share a quiet greeting only they understand—built with GPT-6.3 Astra, ChatGPT, and Blender. | [Watch](https://developers.openai.com/showcase/two-taps) · [Video](https://cdn.openai.com/devhub/showcase/two-taps/film-16b75469e414.webm) |
+| **GPT-6.3 Astra Official Launch Film (Made by Astra)** | OpenAI (@OpenAI) | `Direct Video` | OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it. (82,909 likes on X) | [Watch](https://openai.com/index/introducing-gpt-6-3-astra/) · [Details](https://x.com/OpenAI/status/2131466959531442389) · [Video](https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4) |
+
+## X Viral
+
+| Showcase | Creator | Mode | Description | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **Football Goal Tactical Breakdown + Voiceover** | Moustafa Elhadary (@TheMoustafa_) | `Direct Video` | The author gave the model a clip of a goal and asked where the defence went wrong. It graded each player and returned a 90-second explainer with arrows, player highlights, a voiceover and a piano score. (16,892 likes on X) | [Watch](https://x.com/TheMoustafa_/status/2131471102853722370) · [Video](https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/2160x1080/LLbJheHKu5Jqv2dP.mp4) |
+| **Aftershock (One-Prompt Destruction Game)** | Matt Shumer (@mattshumer_) | `Direct Video` | A browser game where you wreck buildings and watch them come apart. The author says GPT-6.3 Astra made it in one go, and it is playable. (13,661 likes on X) | [Watch](https://www.spawn.co/@mattshumer/aftershock) · [Details](https://x.com/mattshumer_/status/2131474253505573013) · [Video](https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4) |
+| **Sutro Baths Rebuilt in Blender** | Sharif Shameem (@sharifshameem) | `Direct Video` | San Francisco's Sutro Baths, destroyed by fire in 1966, rebuilt as a Blender scene and shown in a 60-second 4K flythrough. (12,690 likes on X) | [Watch](https://x.com/sharifshameem/status/2131470229683548483) · [Video](https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4) |
+| **Live Guitar Recording → Note-by-Note Lesson** | Georgios Konstantopoulos (@gakonst) | `Direct Video` | The author asked for a lesson on Jimi Hendrix's “Little Wing” from a 1969 live show, with annotations on the video synced to a fretboard and tab. The result is a 4.6-minute lesson. (8,902 likes on X) | [Watch](https://x.com/gakonst/status/2131513729556815971) · [Video](https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1920x1080/hXHN6crTBfiZrBbw.mp4) |
+| **Crystal Palace Rebuilt in Blender** | Thomas Ricouard (@Dimillian) | `Direct Video` | London's Crystal Palace, destroyed by fire in 1936, rebuilt by the model as a Blender scene and shown in a 60-second 4K film. (6,386 likes on X) | [Watch](https://x.com/Dimillian/status/2131468152685121921) · [Video](https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4) |
+| **Linea GT (24-Hour Persistent Mode Racing Game)** | Pietro Schirano (@skirano) | `Direct Video` | A 3D racing game called LINEA GT: a garage, circuits from snow to canyon to a night city, rain, a cockpit camera and pit stops. (6,318 likes on X) | [Watch](https://x.com/skirano/status/2131468244158726622) · [Video](https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4) |
+| **64 KiB Demoscene in ARM Assembly** | Allen Goodman (@0x00B1) | `Direct Video` | A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go. (6,271 likes on X) | [Watch](https://x.com/0x00B1/status/2131492760255369600) · [Video](https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4) |
+| **Dark Fantasy RPG in Three.js** | Token Gremlin (@TokenGremlin) | `Direct Video` | I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a monumental gothic cathedral, flooded courtyards, colossal statues, and a knight with… (4,709 likes on X) | [Watch](https://x.com/TokenGremlin/status/2131539183445446770) · [Video](https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4) |
+| **《清明上河图》3D 世界 (3-Hour Build)** | 数字生命卡兹克 (@Khazix0918) | `Direct Video` | 我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界... 美的我想哭，而且还远远不是极限，还可以开着持续模式继续迭代... 这次我真的眩晕瘫坐了... (4,563 likes on X) | [Watch](https://x.com/Khazix0918/status/2131535183144996911) · [Video](https://video.twimg.com/amplify_video/2131534807645696000/vid/avc1/1920x1080/X2jIO9WWFS9pwAxa.mp4) |
+| **Realistic Ocean Simulator** | Peter Vidani (@pter) | `Direct Video` | Over the last week, I used GPT-6.3 Astra to build a realistic ocean simulator. The world has over 50,000 living species, each with their own memory, working… (2,274 likes on X) | [Watch](https://x.com/pter/status/2131511624758669562) · [Video](https://video.twimg.com/amplify_video/2131508721465663488/vid/avc1/1920x1080/yqDuO436H0L32vGv.mp4) |
+| **Gilt Tide (Open-World Beach Town Game)** | Chubby♨️ (@kimmonismus) | `Direct Video` | An open-world game set in a beach town, with missions, a minimap, people on the street and cars you can get into. It runs on three.js. (2,180 likes on X) | [Watch](https://x.com/kimmonismus/status/2131522912675156443) · [Video](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4) |
+| **Phone Audio Isolated & Cleaned Up** | Nick (@nickbaumann_) | `Direct Video` | A before-and-after clip: a low-quality phone recording, isolated and cleaned up using the model's audio understanding. (2,018 likes on X) | [Watch](https://x.com/nickbaumann_/status/2131481862354723192) · [Video](https://video.twimg.com/amplify_video/2131481831237136384/vid/avc1/960x960/kPgCLFWCQJ3_siRN.mp4) |
+| **LumaKeys (Interactive Synth & Piano App)** | Ramon 🎹 (@rvm0n_) | `Direct Video` | ok this is insane. i just asked gpt 6.3 astra to compose an original piano piece and this is what it came up with music theory is solved. | [Watch](https://lumakeys.app) · [Details](https://x.com/rvm0n_/status/2131476626332692831) · [Video](https://video.twimg.com/amplify_video/2131475448202772480/vid/avc1/3840x2160/coyk3h3gkJ52qxC0.mp4) |
+| **Vibeland 3D City District Walk** | Alex (@alxdos_) | `Direct Video` | A walk around the district that GPT-6.3 Astra just made 👇 | [Watch](https://play.vibeland.org/mosaic/6j8of9la) · [Details](https://x.com/alxdos_/status/2131484345588412811) · [Video](https://video.twimg.com/amplify_video/2131483971745619969/vid/avc1/1080x1920/PxkEDa1DWzLKHCEm.mp4) |
 
 ## YouTube
 
@@ -90,8 +124,12 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 
 ## How to Maintain & Contribute
 
-### 1. Add a Showcase
-Edit [`data/showcases.json`](data/showcases.json) and add a new entry with `id`, `title`, `author`, `category`, `playMode` (`interactive`, `video`, `youtube`, or `external`), `embeddable`, `summary`, and verified URLs.
+### 1. Add a Showcase (Manual or One-Command from X)
+Add any public X/Twitter GPT-6.3 Astra showcase automatically (extracts demo links, GitHub repo, cover image, MP4 video, and iframe embeddability):
+```bash
+python3 scripts/add_from_x.py https://x.com/dotey/status/2131909617349480880
+```
+Or edit [`data/showcases.json`](data/showcases.json) directly.
 
 ### 2. Verify Links & Embed Headers
 ```bash

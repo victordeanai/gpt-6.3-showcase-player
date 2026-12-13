@@ -1,5 +1,5 @@
 (() => {
-  const CATEGORY_ORDER = ["All", "Games", "Apps", "Websites", "Short Films", "YouTube", "Community"];
+  const CATEGORY_ORDER = ["All", "Games", "Apps", "Websites", "Short Films", "X Viral", "YouTube", "Community"];
   const MODE_META = {
     interactive: { label: "Playable Live", className: "mode-interactive", cta: "▶ Play Live" },
     video: { label: "Short Film", className: "mode-video", cta: "▶ Watch Film" },
@@ -11,6 +11,7 @@
     Apps: "✨",
     Websites: "🌐",
     "Short Films": "🎬",
+    "X Viral": "🔥",
     YouTube: "📺",
     Community: "🧩",
   };

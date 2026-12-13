@@ -1,0 +1,24 @@
+stages:
+  - verify
+  - deploy
+
+pages:
+  stage: deploy
+  image: alpine:latest
+  script:
+    - rm -rf public
+    - cp -r docs public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+check_links:
+  stage: verify
+  image: python:3.12-slim
+  script:
+    - python3 scripts/check_links.py
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+    - if: $CI_PIPELINE_SOURCE == "web"

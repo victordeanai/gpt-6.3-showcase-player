@@ -15,12 +15,13 @@ DATA_PATH = ROOT / "data" / "showcases.json"
 DOCS_DATA_PATH = ROOT / "docs" / "showcases.json"
 README_PATH = ROOT / "README.md"
 
-CATEGORY_ORDER = ["Games", "Apps", "Websites", "Short Films", "YouTube", "Community"]
+CATEGORY_ORDER = ["Games", "Apps", "Websites", "Short Films", "X Viral", "YouTube", "Community"]
 CATEGORY_EMOJI = {
     "Games": "🎮",
     "Apps": "✨",
     "Websites": "🌐",
     "Short Films": "🎬",
+    "X Viral": "🔥",
     "YouTube": "📺",
     "Community": "🧩",
 }
@@ -100,8 +101,12 @@ def build_readme(data: dict) -> str:
         "",
         "## How to Maintain & Contribute",
         "",
-        "### 1. Add a Showcase",
-        "Edit [`data/showcases.json`](data/showcases.json) and add a new entry with `id`, `title`, `author`, `category`, `playMode` (`interactive`, `video`, `youtube`, or `external`), `embeddable`, `summary`, and verified URLs.",
+        "### 1. Add a Showcase (Manual or One-Command from X)",
+        "Add any public X/Twitter GPT-6.3 Astra showcase automatically (extracts demo links, GitHub repo, cover image, MP4 video, and iframe embeddability):",
+        "```bash",
+        "python3 scripts/add_from_x.py https://x.com/dotey/status/2131909617349480880",
+        "```",
+        "Or edit [`data/showcases.json`](data/showcases.json) directly.",
         "",
         "### 2. Verify Links & Embed Headers",
         "```bash",

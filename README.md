@@ -11,7 +11,7 @@ A curated, link-verified collection and interactive web player for **GPT-6.3 Ast
 GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so external web apps and YouTube demos can't run directly inside a `README.md`. This repo keeps one structured source of truth ([`data/showcases.json`](data/showcases.json)) and automatically powers:
 
 1. **This curated directory (`README.md`)** generated via [`scripts/build_readme.py`](scripts/build_readme.py).
-2. **An interactive Showcase Player (`docs/`)** deployed to GitHub Pages where you can play live apps/games in-page, watch `.webm` short films and YouTube embeds, and filter by category.
+2. **A Playlist-Driven Showcase Player (`docs/`)** deployed to GitHub Pages / GitLab Pages—featuring a live Now Playing stage, right-hand searchable Playlist queue, **Sequential / Shuffle / Repeat One** playback modes, **Auto-Next** (on video end or 20s/45s slideshow timer), **Live App ↔ Cinema Video** switching, and keyboard controls.
 3. **Automated link & embed verification** via [`scripts/check_links.py`](scripts/check_links.py) (with optional GitHub Actions templates in [`ci-templates/github-workflows/`](ci-templates/github-workflows/)).
 
 ## Table of Contents

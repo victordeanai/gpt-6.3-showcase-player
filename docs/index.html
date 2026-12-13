@@ -3,45 +3,153 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
     <title>GPT-6.3 Astra Showcase Player</title>
     <meta
       name="description"
-      content="Curated, link-verified interactive player for GPT-6.3 Astra games, web apps, websites, short films, and community demos."
+      content="Playlist-driven interactive player for GPT-6.3 Astra showcases with sequential playback, shuffle queue, auto-next, live app stage, and video playback."
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="hero">
-      <div class="container hero-inner">
-        <div class="hero-top">
-          <div class="brand">
-            <span class="brand-dot" aria-hidden="true"></span>
-            <span class="brand-label">GPT-6.3 ASTRA</span>
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-name">GPT-6.3 Showcase Player</span>
+        </div>
+        <span class="topbar-meta" id="topbarMeta">Loading playlist…</span>
+      </div>
+
+      <div class="topbar-right">
+        <div class="layout-switch" role="group" aria-label="View mode">
+          <button id="playerViewBtn" class="seg-btn active" type="button">Player</button>
+          <button id="gridViewBtn" class="seg-btn" type="button">Grid</button>
+        </div>
+        <a
+          class="btn btn-outline btn-sm"
+          href="https://github.com/victordeanai/gpt-6.3-showcase-player"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub ↗
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Player + Playlist Workspace -->
+    <main class="workspace" id="playerWorkspace">
+      <!-- Left: Main Stage & Transport -->
+      <section class="player-column" aria-label="Now Playing">
+        <div class="stage-frame" id="stageFrame">
+          <div class="stage-topbar">
+            <div class="now-badge-row">
+              <span class="mode-pill" id="stageModePill">Loading</span>
+              <span class="track-pos" id="trackPosition">0 / 0</span>
+              <span class="queue-mode-badge" id="queueModeBadge">Sequential</span>
+            </div>
+
+            <div class="stage-top-actions">
+              <div class="view-switch hidden" id="viewSwitch" role="group" aria-label="Media view">
+                <button class="switch-btn active" id="switchLiveBtn" type="button">Live App</button>
+                <button class="switch-btn" id="switchVideoBtn" type="button">Video</button>
+              </div>
+              <button class="icon-btn" id="reloadBtn" type="button" title="Reload stage" aria-label="Reload">↻</button>
+              <button class="icon-btn" id="fullscreenBtn" type="button" title="Fullscreen (F)" aria-label="Fullscreen">⛶</button>
+            </div>
           </div>
-          <div class="hero-links">
-            <button id="randomBtn" class="btn btn-ghost" type="button" title="Launch a random playable showcase">
-              Surprise Me
-            </button>
-            <a
-              class="btn btn-outline"
-              href="https://github.com/victordeanai/gpt-6.3-showcase-player"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub Repo
-            </a>
+
+          <div class="stage-viewport" id="stageViewport">
+            <div class="stage-loader hidden" id="stageLoader">
+              <div class="spinner"></div>
+              <span>Loading showcase…</span>
+            </div>
+            <div class="stage-content" id="stageContent"></div>
+            <div class="autoplay-progress hidden" id="autoplayProgressWrap" aria-hidden="true">
+              <div class="autoplay-progress-bar" id="autoplayProgressBar"></div>
+            </div>
+          </div>
+
+          <!-- Transport Controls -->
+          <div class="transport-bar">
+            <div class="transport-group">
+              <button class="transport-btn" id="shuffleBtn" type="button" title="Toggle Shuffle (S)" aria-pressed="false">
+                <span class="t-icon">🔀</span>
+                <span class="t-label">Shuffle</span>
+              </button>
+              <button class="transport-btn" id="prevBtn" type="button" title="Previous (← / P)" aria-label="Previous showcase">
+                <span class="t-icon">⏮</span>
+              </button>
+              <button class="transport-btn transport-primary" id="playPauseBtn" type="button" title="Play / Pause or Next" aria-label="Play or Pause">
+                <span class="t-icon" id="playPauseIcon">▶</span>
+                <span class="t-label" id="playPauseLabel">Autoplay</span>
+              </button>
+              <button class="transport-btn" id="nextBtn" type="button" title="Next (→ / N)" aria-label="Next showcase">
+                <span class="t-icon">⏭</span>
+              </button>
+              <button class="transport-btn" id="repeatBtn" type="button" title="Cycle Repeat Mode (R)">
+                <span class="t-icon" id="repeatIcon">🔁</span>
+                <span class="t-label" id="repeatLabel">Order</span>
+              </button>
+            </div>
+
+            <div class="transport-group transport-right">
+              <label class="select-control" for="autoAdvanceSelect" title="Auto-advance timer for live apps (videos advance automatically when ended)">
+                <span>Auto-Next</span>
+                <select id="autoAdvanceSelect">
+                  <option value="video-only" selected>On Video End</option>
+                  <option value="20">20s Slideshow</option>
+                  <option value="45">45s Slideshow</option>
+                  <option value="off">Off</option>
+                </select>
+              </label>
+
+              <label class="select-control" for="preferModeSelect" title="Preferred playback mode when a showcase has both Live App and Video">
+                <span>Prefer</span>
+                <select id="preferModeSelect">
+                  <option value="live" selected>Live App</option>
+                  <option value="video">Video (Cinema)</option>
+                </select>
+              </label>
+
+              <button class="btn btn-ghost btn-sm" id="copyLinkBtn" type="button" title="Copy direct link to current showcase">
+                Share
+              </button>
+            </div>
           </div>
         </div>
 
-        <h1 class="hero-title">GPT-6.3 Showcase Player</h1>
-        <p class="hero-subtitle">
-          Curated, link-verified directory and interactive theater for playable GPT-6.3 Astra games,
-          apps, websites, code-directed short films, and community builds.
-        </p>
+        <!-- Now Playing Details -->
+        <div class="now-info-card">
+          <div class="now-info-header">
+            <div class="now-info-titles">
+              <h1 id="nowTitle">Select a showcase</h1>
+              <p id="nowAuthor"></p>
+            </div>
+            <div class="now-info-links">
+              <a class="btn btn-primary btn-sm" id="openLiveLink" href="#" target="_blank" rel="noopener noreferrer">Open Live ↗</a>
+              <a class="btn btn-outline btn-sm hidden" id="openSourceLink" href="#" target="_blank" rel="noopener noreferrer">Source</a>
+              <a class="btn btn-outline btn-sm hidden" id="openPostLink" href="#" target="_blank" rel="noopener noreferrer">X Post</a>
+            </div>
+          </div>
+          <p class="now-summary" id="nowSummary"></p>
+          <div class="now-bottom-row">
+            <div class="tag-row" id="nowTags"></div>
+            <span class="shortcuts-hint">
+              Shortcuts: <kbd>←</kbd> <kbd>→</kbd> prev/next · <kbd>S</kbd> shuffle · <kbd>V</kbd> live/video · <kbd>F</kbd> fullscreen · <kbd>/</kbd> search
+            </span>
+          </div>
+        </div>
+      </section>
 
-        <div class="hero-stats" id="heroStats" aria-live="polite"></div>
+      <!-- Right: Interactive Playlist Sidebar -->
+      <aside class="playlist-column" aria-label="Showcase Playlist">
+        <div class="playlist-header">
+          <div class="playlist-title-row">
+            <h2>Playlist</h2>
+            <span class="playlist-count" id="playlistCount">0 items</span>
+          </div>
 
-        <div class="controls">
           <div class="search-wrap">
             <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <circle cx="11" cy="11" r="7"></circle>
@@ -50,91 +158,41 @@
             <input
               id="searchInput"
               type="search"
-              placeholder="Search showcases, creators, or tags... (press /)"
+              placeholder="Filter playlist… (press /)"
               autocomplete="off"
-              aria-label="Search showcases"
+              aria-label="Filter playlist"
             />
           </div>
 
-          <label class="toggle-chip" for="playableOnly">
-            <input id="playableOnly" type="checkbox" />
-            <span>In-page playable only</span>
-          </label>
+          <div class="playlist-toggles">
+            <label class="mini-check" for="playableOnly">
+              <input id="playableOnly" type="checkbox" />
+              <span>Playable in-page</span>
+            </label>
+            <button class="text-btn" id="reshuffleBtn" type="button" title="Reshuffle current playlist">
+              🔀 Reshuffle Queue
+            </button>
+          </div>
+
+          <nav class="category-bar" id="categoryBar" aria-label="Filter playlist by category"></nav>
         </div>
 
-        <nav class="category-bar" id="categoryBar" aria-label="Filter by category"></nav>
-      </div>
-    </header>
-
-    <main class="container main-content">
-      <div class="results-meta">
-        <span id="resultsCount">Loading showcases…</span>
-        <span class="keyboard-hint">Tip: Hover cards for video preview · Use <kbd>←</kbd> <kbd>→</kbd> in player</span>
-      </div>
-
-      <section class="grid" id="showcaseGrid" aria-label="Showcases"></section>
-      <div class="empty-state hidden" id="emptyState">
-        <h3>No showcases match your filter</h3>
-        <p>Try clearing the search query or switching back to All categories.</p>
-        <button id="resetFiltersBtn" class="btn btn-primary" type="button">Reset Filters</button>
-      </div>
+        <div class="playlist-list" id="playlistList" role="list"></div>
+        <div class="playlist-empty hidden" id="playlistEmpty">
+          <p>No cases match your filter.</p>
+          <button class="btn btn-primary btn-sm" id="resetFiltersBtn" type="button">Reset Filters</button>
+        </div>
+      </aside>
     </main>
 
-    <footer class="footer">
-      <div class="container footer-inner">
-        <p>
-          Maintained in
-          <a href="https://github.com/victordeanai/gpt-6.3-showcase-player" target="_blank" rel="noopener noreferrer">
-            victordeanai/gpt-6.3-showcase-player
-          </a>
-          · All demos and films belong to their respective creators.
-        </p>
-        <p id="updatedAt"></p>
+    <!-- Optional Grid Browse View -->
+    <section class="grid-view hidden" id="gridView" aria-label="Grid view">
+      <div class="grid-toolbar">
+        <span id="gridResultsCount">Showing 0 showcases</span>
+        <button class="btn btn-primary btn-sm" id="backToPlayerBtn" type="button">← Back to Player</button>
       </div>
-    </footer>
-
-    <!-- Interactive Theater Player Modal -->
-    <div class="modal hidden" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-backdrop" id="modalBackdrop"></div>
-      <div class="modal-shell" id="modalShell">
-        <div class="modal-header">
-          <div class="modal-title-group">
-            <span class="mode-pill" id="modalModePill"></span>
-            <div>
-              <h2 id="modalTitle"></h2>
-              <p id="modalAuthor"></p>
-            </div>
-          </div>
-
-          <div class="modal-actions">
-            <div class="view-switch hidden" id="viewSwitch" role="group" aria-label="Playback view">
-              <button class="switch-btn active" id="switchLiveBtn" type="button">Live App</button>
-              <button class="switch-btn" id="switchVideoBtn" type="button">Preview Video</button>
-            </div>
-            <button class="icon-btn" id="prevBtn" type="button" title="Previous showcase (←)" aria-label="Previous showcase">←</button>
-            <button class="icon-btn" id="nextBtn" type="button" title="Next showcase (→)" aria-label="Next showcase">→</button>
-            <button class="icon-btn" id="reloadBtn" type="button" title="Reload stage" aria-label="Reload">↻</button>
-            <button class="icon-btn" id="fullscreenBtn" type="button" title="Toggle fullscreen" aria-label="Fullscreen">⛶</button>
-            <a class="btn btn-primary btn-sm" id="openLiveLink" href="#" target="_blank" rel="noopener noreferrer">Open Live ↗</a>
-            <a class="btn btn-outline btn-sm hidden" id="openSourceLink" href="#" target="_blank" rel="noopener noreferrer">Details</a>
-            <button class="icon-btn close-btn" id="closeModalBtn" type="button" title="Close (Esc)" aria-label="Close">✕</button>
-          </div>
-        </div>
-
-        <div class="modal-stage" id="modalStage">
-          <div class="stage-loader hidden" id="stageLoader">
-            <div class="spinner"></div>
-            <span>Loading showcase…</span>
-          </div>
-          <div class="stage-content" id="stageContent"></div>
-        </div>
-
-        <div class="modal-footer">
-          <p id="modalSummary"></p>
-          <div class="tag-row" id="modalTags"></div>
-        </div>
-      </div>
-    </div>
+      <div class="grid" id="showcaseGrid"></div>
+    </section>
 
     <script src="app.js"></script>
   </body>

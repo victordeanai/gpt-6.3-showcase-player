@@ -1186,6 +1186,234 @@
         "Exploration",
         "X/Twitter"
       ]
+    },
+    {
+      "id": "studio-yebisu-cpp-32m-film",
+      "title": "Pure C++ 32.4M-Polygon Film (19 Cuts, 0 Live Footage)",
+      "author": "StudioYebisu (@studio_yebisu)",
+      "category": "Short Films",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": true,
+      "summary": "Japanese creator's 19-cut, 32.4-million-polygon cinematic film written 100% in C++ with GPT-6.3 Astra in 1h 7m—zero live-action footage. (4,620 likes on X)",
+      "liveUrl": "https://x.com/studio_yebisu/status/2131579293029597259",
+      "sourceUrl": "https://x.com/studio_yebisu/status/2131579293029597259",
+      "postUrl": "https://x.com/studio_yebisu/status/2131579293029597259",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2131579184141185025/img/qwXyeJ6WtQ8EdRGQ.jpg",
+      "tags": [
+        "C++",
+        "3D Cinematics",
+        "32.4M Polygons",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4?tag=29"
+    },
+    {
+      "id": "tao-west-lake-24h",
+      "title": "杭州西湖「24 小时动态风景」全屏交互网页",
+      "author": "Tao Wang (@Tao100086)",
+      "category": "X Viral",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": false,
+      "summary": "Full-screen interactive Hangzhou West Lake 24-hour scenery experience—scrub the clock from dawn and misty rain to snowfall with synced ambient audio.",
+      "liveUrl": "https://x.com/Tao100086/status/2131538701612355858",
+      "sourceUrl": "https://x.com/Tao100086/status/2131538701612355858",
+      "postUrl": "https://x.com/Tao100086/status/2131538701612355858",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2131534424798019584/img/B15N1qRKlDxCgQIs.jpg",
+      "tags": [
+        "West Lake",
+        "Interactive",
+        "Ambient Audio",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2131534424798019584/vid/avc1/2940x1554/zneCNKG3IqpAG7gN.mp4?tag=29"
+    },
+    {
+      "id": "sree-1900s-bathhouse-3d",
+      "title": "1900s Seaside Bathhouse Rebuilt in 3D",
+      "author": "Sree (@srikanthvaluri)",
+      "category": "X Viral",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": false,
+      "summary": "3D reconstruction of a 1900s seaside bathhouse built with GPT-6.3 Astra featuring dramatic water and architectural lighting.",
+      "liveUrl": "https://x.com/srikanthvaluri/status/2131466803415326831",
+      "sourceUrl": "https://x.com/srikanthvaluri/status/2131466803415326831",
+      "postUrl": "https://x.com/srikanthvaluri/status/2131466803415326831",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2131466649014587392/img/_E05Xx_Da929TC-W.jpg",
+      "tags": [
+        "3D",
+        "Architecture",
+        "Bathhouse",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2131466649014587392/vid/avc1/2880x1800/iAC9nh9cP3oKKT6_.mp4?tag=29"
+    },
+    {
+      "id": "petergostev-13-cpp-films",
+      "title": "13 Open-Source C++ Short Films (Night Shift & More)",
+      "author": "Peter Gostev (@petergostev)",
+      "category": "Community",
+      "playMode": "external",
+      "embeddable": false,
+      "featured": false,
+      "summary": "Open-source collection of 13 procedural C++ short films generated with GPT-6.3 Astra, complete with source code and READMEs.",
+      "liveUrl": "https://github.com/petergpt/cpp-3d-styles/blob/main/films/night-shift/README.md",
+      "sourceUrl": "https://github.com/petergpt/cpp-3d-styles/blob/main/films/night-shift/README.md",
+      "postUrl": "https://x.com/petergostev/status/2131894288191504481",
+      "coverImage": "https://pbs.twimg.com/media/HZYChS4WsAAX7hb.jpg?name=orig",
+      "tags": [
+        "C++",
+        "Short Films",
+        "Open Source",
+        "X/Twitter"
+      ]
+    },
+    {
+      "id": "khazix-wandering-earth-elevator",
+      "title": "《流浪地球 2》太空电梯 Blender 特效 (2-Hour Build)",
+      "author": "数字生命卡兹克 (@Khazix0918)",
+      "category": "X Viral",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": true,
+      "summary": "Wandering Earth 2 space elevator VFX scene built in Blender by GPT-6.3 Astra in 2 hours. (2,276 likes on X)",
+      "liveUrl": "https://x.com/Khazix0918/status/2131536108823662964",
+      "sourceUrl": "https://x.com/Khazix0918/status/2131536108823662964",
+      "postUrl": "https://x.com/Khazix0918/status/2131536108823662964",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2131535849691209728/img/rjWzKf0jfwkPeWcN.jpg",
+      "tags": [
+        "Blender",
+        "Sci-Fi",
+        "VFX",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2131535849691209728/vid/avc1/1920x1080/rdNOl6qkUb7PI8vO.mp4?tag=29"
+    },
+    {
+      "id": "dzy-ink-chinese-dragon",
+      "title": "纯代码「水墨中国龙」(Pure-Code Ink Dragon)",
+      "author": "Dzy (@j4kcdq)",
+      "category": "X Viral",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": false,
+      "summary": "Flowing traditional Chinese ink-wash dragon animation generated purely in code by GPT-6.3 Astra with zero external assets. (1,222 likes on X)",
+      "liveUrl": "https://x.com/j4kcdq/status/2131519395314925694",
+      "sourceUrl": "https://x.com/j4kcdq/status/2131519395314925694",
+      "postUrl": "https://x.com/j4kcdq/status/2131519395314925694",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg",
+      "tags": [
+        "Pure Code",
+        "Chinese Aesthetics",
+        "Animation",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4?tag=29"
+    },
+    {
+      "id": "lanshu-xiaoyaoyou",
+      "title": "庄子《逍遥游》3D 意境短片 (28-Min Build)",
+      "author": "岚叔 (@lanshu)",
+      "category": "X Viral",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": false,
+      "summary": "Zhuangzi's Xiaoyaoyou visual adaptation created with GPT-6.3 Astra in 28 minutes. (853 likes on X)",
+      "liveUrl": "https://x.com/lanshu/status/2131498828822085869",
+      "sourceUrl": "https://x.com/lanshu/status/2131498828822085869",
+      "postUrl": "https://x.com/lanshu/status/2131498828822085869",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2131497478210084864/img/bh4PEpSVqQeDKq3o.jpg",
+      "tags": [
+        "Chinese Aesthetics",
+        "3D",
+        "Short Film",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/3840x1600/WLSEJyJu8temt3vG.mp4?tag=29"
+    },
+    {
+      "id": "jack-cinematic-3d-scene",
+      "title": "GPT-6.3 Astra 电影大片级 3D 场景",
+      "author": "Jack (@JacksAISites)",
+      "category": "X Viral",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": true,
+      "summary": "Feature-film-style 3D cinematic scene generated with GPT-6.3 Astra (2.9k+ likes on X). (3,717 likes on X)",
+      "liveUrl": "https://x.com/JacksAISites/status/2131493675142389803",
+      "sourceUrl": "https://x.com/JacksAISites/status/2131493675142389803",
+      "postUrl": "https://x.com/JacksAISites/status/2131493675142389803",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2131475667925794816/img/0IuwrA_vabJjHV9i.jpg",
+      "tags": [
+        "3D Cinematics",
+        "VFX",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2131475667925794816/vid/avc1/3840x1920/v16FvQTUiJzfvK7B.mp4?tag=29"
+    },
+    {
+      "id": "myles-weathering-with-you",
+      "title": "同提示词复刻《天气之子》场景对比",
+      "author": "myles bsi (@mylesBaiM)",
+      "category": "X Viral",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": false,
+      "summary": "Side-by-side recreation of Weathering With You scenes built from the same prompt using GPT-6.3 Astra. (586 likes on X)",
+      "liveUrl": "https://x.com/mylesBaiM/status/2129258230702583829",
+      "sourceUrl": "https://x.com/mylesBaiM/status/2129258230702583829",
+      "postUrl": "https://x.com/mylesBaiM/status/2129258230702583829",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg",
+      "tags": [
+        "Anime",
+        "Comparison",
+        "3D",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4?tag=29"
+    },
+    {
+      "id": "heithon-mspaint-london",
+      "title": "GPT-6.3 Astra 控制鼠标在 Windows 画图手绘伦敦街头",
+      "author": "Heithon (@UFO2002616)",
+      "category": "X Viral",
+      "playMode": "video",
+      "embeddable": true,
+      "featured": false,
+      "summary": "Computer-use timelapse: GPT-6.3 Astra directly controls the mouse in Windows Paint for 30+ minutes to paint a London street scene. (552 likes on X)",
+      "liveUrl": "https://x.com/UFO2002616/status/2131494081184567652",
+      "sourceUrl": "https://x.com/UFO2002616/status/2131494081184567652",
+      "postUrl": "https://x.com/UFO2002616/status/2131494081184567652",
+      "coverImage": "https://pbs.twimg.com/amplify_video_thumb/2131494024603484160/img/fS-u7B7DEpodKetq.jpg",
+      "tags": [
+        "Computer Use",
+        "Art",
+        "Timelapse",
+        "X/Twitter"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2131494024603484160/vid/avc1/1920x1080/PqUEA-9phiv8bciY.mp4?tag=29"
+    },
+    {
+      "id": "yt-victalk-snow-west-lake",
+      "title": "《雪落西湖》西湖十景无人机航拍实测 (Vic TALK)",
+      "author": "Vic TALK (@victalk6886)",
+      "category": "YouTube",
+      "playMode": "youtube",
+      "embeddable": true,
+      "featured": false,
+      "summary": "Real-world test generating a snowy Hangzhou West Lake aerial drone-style video with GPT-6.3 Astra in under 10 minutes (<2% quota).",
+      "liveUrl": "https://www.youtube.com/watch?v=mVOzLStbd1Y",
+      "sourceUrl": "https://www.youtube.com/watch?v=mVOzLStbd1Y",
+      "youtubeId": "mVOzLStbd1Y",
+      "coverImage": "https://i.ytimg.com/vi/mVOzLStbd1Y/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "West Lake",
+        "Chinese",
+        "Video"
+      ]
     }
   ]
 }

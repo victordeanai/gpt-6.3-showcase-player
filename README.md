@@ -4,7 +4,7 @@ A curated, link-verified collection and interactive web player for **GPT-6.3 Ast
 
 ▶️ **Live Interactive Player (GitHub Pages):** https://victordeanai.github.io/gpt-6.3-showcase-player/
 
-> **Stats:** `59` curated showcases · `55` directly playable in the web player · Last verified `2026-12-13`
+> **Stats:** `70` curated showcases · `65` directly playable in the web player · Last verified `2026-12-13`
 
 ## Why a Showcase Player?
 
@@ -19,10 +19,10 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 - [🎮 Games (9)](#games)
 - [✨ Apps (10)](#apps)
 - [🌐 Websites (8)](#websites)
-- [🎬 Short Films (6)](#short-films)
-- [🔥 X Viral (14)](#x-viral)
-- [📺 YouTube (6)](#youtube)
-- [🧩 Community (6)](#community)
+- [🎬 Short Films (7)](#short-films)
+- [🔥 X Viral (22)](#x-viral)
+- [📺 YouTube (7)](#youtube)
+- [🧩 Community (7)](#community)
 
 ---
 
@@ -78,6 +78,7 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **Vesper House** | Thomas Ricouard (OpenAI) | `Direct Video` | Atmospheric single-shot cinematic glide through a rain-streaked window, generated programmatically. | [Watch](https://developers.openai.com/showcase/vesper-house) · [Video](https://cdn.openai.com/devhub/showcase/vesper-house/film-8add4ed4b96b.webm) |
 | **Two Taps** | Chad Nelson (OpenAI) | `Direct Video` | Two farm robots share a quiet greeting only they understand—built with GPT-6.3 Astra, ChatGPT, and Blender. | [Watch](https://developers.openai.com/showcase/two-taps) · [Video](https://cdn.openai.com/devhub/showcase/two-taps/film-16b75469e414.webm) |
 | **GPT-6.3 Astra Official Launch Film (Made by Astra)** | OpenAI (@OpenAI) | `Direct Video` | OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it. (82,909 likes on X) | [Watch](https://openai.com/index/introducing-gpt-6-3-astra/) · [Details](https://x.com/OpenAI/status/2131466959531442389) · [Video](https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4) |
+| **Pure C++ 32.4M-Polygon Film (19 Cuts, 0 Live Footage)** | StudioYebisu (@studio_yebisu) | `Direct Video` | Japanese creator's 19-cut, 32.4-million-polygon cinematic film written 100% in C++ with GPT-6.3 Astra in 1h 7m—zero live-action footage. (4,620 likes on X) | [Watch](https://x.com/studio_yebisu/status/2131579293029597259) · [Video](https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4?tag=29) |
 
 ## X Viral
 
@@ -97,6 +98,14 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **Phone Audio Isolated & Cleaned Up** | Nick (@nickbaumann_) | `Direct Video` | A before-and-after clip: a low-quality phone recording, isolated and cleaned up using the model's audio understanding. (2,018 likes on X) | [Watch](https://x.com/nickbaumann_/status/2131481862354723192) · [Video](https://video.twimg.com/amplify_video/2131481831237136384/vid/avc1/960x960/kPgCLFWCQJ3_siRN.mp4) |
 | **LumaKeys (Interactive Synth & Piano App)** | Ramon 🎹 (@rvm0n_) | `Direct Video` | ok this is insane. i just asked gpt 6.3 astra to compose an original piano piece and this is what it came up with music theory is solved. | [Watch](https://lumakeys.app) · [Details](https://x.com/rvm0n_/status/2131476626332692831) · [Video](https://video.twimg.com/amplify_video/2131475448202772480/vid/avc1/3840x2160/coyk3h3gkJ52qxC0.mp4) |
 | **Vibeland 3D City District Walk** | Alex (@alxdos_) | `Direct Video` | A walk around the district that GPT-6.3 Astra just made 👇 | [Watch](https://play.vibeland.org/mosaic/6j8of9la) · [Details](https://x.com/alxdos_/status/2131484345588412811) · [Video](https://video.twimg.com/amplify_video/2131483971745619969/vid/avc1/1080x1920/PxkEDa1DWzLKHCEm.mp4) |
+| **杭州西湖「24 小时动态风景」全屏交互网页** | Tao Wang (@Tao100086) | `Direct Video` | Full-screen interactive Hangzhou West Lake 24-hour scenery experience—scrub the clock from dawn and misty rain to snowfall with synced ambient audio. | [Watch](https://x.com/Tao100086/status/2131538701612355858) · [Video](https://video.twimg.com/amplify_video/2131534424798019584/vid/avc1/2940x1554/zneCNKG3IqpAG7gN.mp4?tag=29) |
+| **1900s Seaside Bathhouse Rebuilt in 3D** | Sree (@srikanthvaluri) | `Direct Video` | 3D reconstruction of a 1900s seaside bathhouse built with GPT-6.3 Astra featuring dramatic water and architectural lighting. | [Watch](https://x.com/srikanthvaluri/status/2131466803415326831) · [Video](https://video.twimg.com/amplify_video/2131466649014587392/vid/avc1/2880x1800/iAC9nh9cP3oKKT6_.mp4?tag=29) |
+| **《流浪地球 2》太空电梯 Blender 特效 (2-Hour Build)** | 数字生命卡兹克 (@Khazix0918) | `Direct Video` | Wandering Earth 2 space elevator VFX scene built in Blender by GPT-6.3 Astra in 2 hours. (2,276 likes on X) | [Watch](https://x.com/Khazix0918/status/2131536108823662964) · [Video](https://video.twimg.com/amplify_video/2131535849691209728/vid/avc1/1920x1080/rdNOl6qkUb7PI8vO.mp4?tag=29) |
+| **纯代码「水墨中国龙」(Pure-Code Ink Dragon)** | Dzy (@j4kcdq) | `Direct Video` | Flowing traditional Chinese ink-wash dragon animation generated purely in code by GPT-6.3 Astra with zero external assets. (1,222 likes on X) | [Watch](https://x.com/j4kcdq/status/2131519395314925694) · [Video](https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4?tag=29) |
+| **庄子《逍遥游》3D 意境短片 (28-Min Build)** | 岚叔 (@lanshu) | `Direct Video` | Zhuangzi's Xiaoyaoyou visual adaptation created with GPT-6.3 Astra in 28 minutes. (853 likes on X) | [Watch](https://x.com/lanshu/status/2131498828822085869) · [Video](https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/3840x1600/WLSEJyJu8temt3vG.mp4?tag=29) |
+| **GPT-6.3 Astra 电影大片级 3D 场景** | Jack (@JacksAISites) | `Direct Video` | Feature-film-style 3D cinematic scene generated with GPT-6.3 Astra (2.9k+ likes on X). (3,717 likes on X) | [Watch](https://x.com/JacksAISites/status/2131493675142389803) · [Video](https://video.twimg.com/amplify_video/2131475667925794816/vid/avc1/3840x1920/v16FvQTUiJzfvK7B.mp4?tag=29) |
+| **同提示词复刻《天气之子》场景对比** | myles bsi (@mylesBaiM) | `Direct Video` | Side-by-side recreation of Weathering With You scenes built from the same prompt using GPT-6.3 Astra. (586 likes on X) | [Watch](https://x.com/mylesBaiM/status/2129258230702583829) · [Video](https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4?tag=29) |
+| **GPT-6.3 Astra 控制鼠标在 Windows 画图手绘伦敦街头** | Heithon (@UFO2002616) | `Direct Video` | Computer-use timelapse: GPT-6.3 Astra directly controls the mouse in Windows Paint for 30+ minutes to paint a London street scene. (552 likes on X) | [Watch](https://x.com/UFO2002616/status/2131494081184567652) · [Video](https://video.twimg.com/amplify_video/2131494024603484160/vid/avc1/1920x1080/PqUEA-9phiv8bciY.mp4?tag=29) |
 
 ## YouTube
 
@@ -108,6 +117,7 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **GPT-6.3 ASTRA: OpenAI's New AI Can Hear and See! FULL TEST** | Lem. | `YouTube Embed` | Comprehensive test of native audio/video understanding, one-shot 3D scenes, physics tracking, and coding. | [Watch](https://www.youtube.com/watch?v=sQvFeYdBWQE) |
 | **GPT-6.3 Astra Deep Dive: Native Video and 24-Hour Persistence** | ClaudeCraft AI | `YouTube Embed` | Deep dive into GPT-6.3 Astra's native video perception and 24-hour Persistent Mode for autonomous workflows. | [Watch](https://www.youtube.com/watch?v=fj0f8_3miKw) |
 | **OpenAI's GPT-6.3 Astra: Real Demos, Benchmarks & The Catch** | schdxyz | `YouTube Embed` | Covers Terminal-Bench 4.1, LVBench native video benchmarks, interactive web apps, and practical developer caveats. | [Watch](https://www.youtube.com/watch?v=N1qLFVjO-K0) |
+| **《雪落西湖》西湖十景无人机航拍实测 (Vic TALK)** | Vic TALK (@victalk6886) | `YouTube Embed` | Real-world test generating a snowy Hangzhou West Lake aerial drone-style video with GPT-6.3 Astra in under 10 minutes (<2% quota). | [Watch](https://www.youtube.com/watch?v=mVOzLStbd1Y) |
 
 ## Community
 
@@ -119,6 +129,7 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **GPT-6 Astra Three.js Miniature Scenes** | XinyuWang250428 | `External Link` | Single-file HTML Three.js miniature dioramas (coastal island, rainy convenience store, sunlit room) with orbit controls. | [Open](https://github.com/XinyuWang250428/gpt6-Astra_3.js) |
 | **Three.js Eval (Blind 3D Coding Arena)** | Three.js Eval Community | `External Link` | Head-to-head blind Three.js scene evaluation arena comparing GPT-6.3 Astra against other frontier coding models. | [Open](https://threejseval.com/) · [Details](https://news.ycombinator.com/item?id=50859982) |
 | **Introducing GPT-6.3 Astra (Official Launch & Docs)** | OpenAI | `External Link` | Official OpenAI announcement covering native audio/video understanding, Persistent Mode, benchmarks, and API specs. | [Open](https://openai.com/index/introducing-gpt-6-3-astra/) · [Details](https://developers.openai.com/api/docs/models/gpt-6.3-astra) |
+| **13 Open-Source C++ Short Films (Night Shift & More)** | Peter Gostev (@petergostev) | `External Link` | Open-source collection of 13 procedural C++ short films generated with GPT-6.3 Astra, complete with source code and READMEs. | [Open](https://github.com/petergpt/cpp-3d-styles/blob/main/films/night-shift/README.md) |
 
 ---
 

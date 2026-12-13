@@ -1,0 +1,23 @@
+name: Check Showcase Links
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  pull_request:
+    paths:
+      - "data/showcases.json"
+      - "scripts/check_links.py"
+  workflow_dispatch:
+
+jobs:
+  verify-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify showcase links and embed headers
+        run: python3 scripts/check_links.py

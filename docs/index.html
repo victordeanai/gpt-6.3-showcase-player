@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPT-6.3 Astra Showcase Player</title>
+    <meta
+      name="description"
+      content="Curated, link-verified interactive player for GPT-6.3 Astra games, web apps, websites, short films, and community demos."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container hero-inner">
+        <div class="hero-top">
+          <div class="brand">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span class="brand-label">GPT-6.3 ASTRA</span>
+          </div>
+          <div class="hero-links">
+            <button id="randomBtn" class="btn btn-ghost" type="button" title="Launch a random playable showcase">
+              Surprise Me
+            </button>
+            <a
+              class="btn btn-outline"
+              href="https://github.com/victordeanai/gpt-6.3-showcase-player"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Repo
+            </a>
+          </div>
+        </div>
+
+        <h1 class="hero-title">GPT-6.3 Showcase Player</h1>
+        <p class="hero-subtitle">
+          Curated, link-verified directory and interactive theater for playable GPT-6.3 Astra games,
+          apps, websites, code-directed short films, and community builds.
+        </p>
+
+        <div class="hero-stats" id="heroStats" aria-live="polite"></div>
+
+        <div class="controls">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search showcases, creators, or tags... (press /)"
+              autocomplete="off"
+              aria-label="Search showcases"
+            />
+          </div>
+
+          <label class="toggle-chip" for="playableOnly">
+            <input id="playableOnly" type="checkbox" />
+            <span>In-page playable only</span>
+          </label>
+        </div>
+
+        <nav class="category-bar" id="categoryBar" aria-label="Filter by category"></nav>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <div class="results-meta">
+        <span id="resultsCount">Loading showcases…</span>
+        <span class="keyboard-hint">Tip: Hover cards for video preview · Use <kbd>←</kbd> <kbd>→</kbd> in player</span>
+      </div>
+
+      <section class="grid" id="showcaseGrid" aria-label="Showcases"></section>
+      <div class="empty-state hidden" id="emptyState">
+        <h3>No showcases match your filter</h3>
+        <p>Try clearing the search query or switching back to All categories.</p>
+        <button id="resetFiltersBtn" class="btn btn-primary" type="button">Reset Filters</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          Maintained in
+          <a href="https://github.com/victordeanai/gpt-6.3-showcase-player" target="_blank" rel="noopener noreferrer">
+            victordeanai/gpt-6.3-showcase-player
+          </a>
+          · All demos and films belong to their respective creators.
+        </p>
+        <p id="updatedAt"></p>
+      </div>
+    </footer>
+
+    <!-- Interactive Theater Player Modal -->
+    <div class="modal hidden" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-shell" id="modalShell">
+        <div class="modal-header">
+          <div class="modal-title-group">
+            <span class="mode-pill" id="modalModePill"></span>
+            <div>
+              <h2 id="modalTitle"></h2>
+              <p id="modalAuthor"></p>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <div class="view-switch hidden" id="viewSwitch" role="group" aria-label="Playback view">
+              <button class="switch-btn active" id="switchLiveBtn" type="button">Live App</button>
+              <button class="switch-btn" id="switchVideoBtn" type="button">Preview Video</button>
+            </div>
+            <button class="icon-btn" id="prevBtn" type="button" title="Previous showcase (←)" aria-label="Previous showcase">←</button>
+            <button class="icon-btn" id="nextBtn" type="button" title="Next showcase (→)" aria-label="Next showcase">→</button>
+            <button class="icon-btn" id="reloadBtn" type="button" title="Reload stage" aria-label="Reload">↻</button>
+            <button class="icon-btn" id="fullscreenBtn" type="button" title="Toggle fullscreen" aria-label="Fullscreen">⛶</button>
+            <a class="btn btn-primary btn-sm" id="openLiveLink" href="#" target="_blank" rel="noopener noreferrer">Open Live ↗</a>
+            <a class="btn btn-outline btn-sm hidden" id="openSourceLink" href="#" target="_blank" rel="noopener noreferrer">Details</a>
+            <button class="icon-btn close-btn" id="closeModalBtn" type="button" title="Close (Esc)" aria-label="Close">✕</button>
+          </div>
+        </div>
+
+        <div class="modal-stage" id="modalStage">
+          <div class="stage-loader hidden" id="stageLoader">
+            <div class="spinner"></div>
+            <span>Loading showcase…</span>
+          </div>
+          <div class="stage-content" id="stageContent"></div>
+        </div>
+
+        <div class="modal-footer">
+          <p id="modalSummary"></p>
+          <div class="tag-row" id="modalTags"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

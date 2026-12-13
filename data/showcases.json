@@ -504,7 +504,7 @@
       "summary": "Community 3D showcase gallery featuring Blender, Three.js, and Unreal Engine scenes built with GPT-6.3 Astra.",
       "liveUrl": "https://carpentry-liu.github.io/awesome-astra-3d/",
       "sourceUrl": "https://github.com/carpentry-liu/awesome-astra-3d",
-      "coverImage": "",
+      "coverImage": "https://opengraph.githubassets.com/0e682f9469c6d8f6ebf5d195d37e14c3e368a602a5f199912aa1b23031679b3f/carpentry-liu/awesome-astra-3d",
       "tags": [
         "Community",
         "3D",
@@ -524,7 +524,7 @@
       "summary": "306 source-backed 3D prompts, interactive demos, and GPT-6.3 Astra Persistent Mode blueprints for Blender and Three.js.",
       "liveUrl": "https://beatapi.io/gpt-6-astra-3d-prompts",
       "sourceUrl": "https://github.com/BeatAPI/awesome-3d-prompts",
-      "coverImage": "",
+      "coverImage": "https://opengraph.githubassets.com/063f155b8c7c640138ad821077119a4fb45547ec89ed8d1e2833baf4aa67cc6a/BeatAPI/awesome-3d-prompts",
       "tags": [
         "Community",
         "Prompts",
@@ -543,7 +543,7 @@
       "summary": "Large community archive indexing 1,000+ GPT-6.3 Astra creations shared on X, with covers, MP4s, and breakdowns.",
       "liveUrl": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
       "sourceUrl": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
-      "coverImage": "",
+      "coverImage": "https://opengraph.githubassets.com/d54c74c9ba5a483b6e07d56d2dce99a3ddb6b94587ed9c452633c60ce29b54ab/flowith-ai/awesome-gpt-6.3-astra",
       "tags": [
         "Community",
         "Curated List",
@@ -561,7 +561,7 @@
       "summary": "Single-file HTML Three.js miniature dioramas (coastal island, rainy convenience store, sunlit room) with orbit controls.",
       "liveUrl": "https://github.com/XinyuWang250428/gpt6-Astra_3.js",
       "sourceUrl": "https://github.com/XinyuWang250428/gpt6-Astra_3.js",
-      "coverImage": "",
+      "coverImage": "https://opengraph.githubassets.com/d6b24b3a688cea6b84f11c375b79d37ad87dbc9487ab7b22b45c2ac4cdcfe710/XinyuWang250428/gpt6-Astra_3.js",
       "tags": [
         "Community",
         "Three.js",
@@ -579,7 +579,7 @@
       "summary": "Head-to-head blind Three.js scene evaluation arena comparing GPT-6.3 Astra against other frontier coding models.",
       "liveUrl": "https://threejseval.com/",
       "sourceUrl": "https://news.ycombinator.com/item?id=50859982",
-      "coverImage": "",
+      "coverImage": "https://threejseval.com/og.jpg",
       "tags": [
         "Benchmark",
         "Three.js",
@@ -597,7 +597,7 @@
       "summary": "Official OpenAI announcement covering native audio/video understanding, Persistent Mode, benchmarks, and API specs.",
       "liveUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
-      "coverImage": "",
+      "coverImage": "https://developers.openai.com/og/api/docs/models/gpt-6.3-astra.png",
       "tags": [
         "Official",
         "Announcement",

@@ -1874,20 +1874,23 @@
     {
       "id": "starknightt-storm-run",
       "title": "Storm Run (Night Squall Boat Sim)",
-      "author": "StarKnightt",
+      "author": "Prasenjit (@prasenx / StarKnightt)",
       "category": "Games",
       "playMode": "interactive",
       "embeddable": true,
-      "featured": false,
-      "summary": "Pilot the wooden fishing boat Mairi through breaking swells and lightning flashes past a lighthouse into harbour—built in Three.js with GPT-6.3 Astra in Codex.",
+      "featured": true,
+      "summary": "Pilot the wooden fishing boat Mairi through breaking swells and lightning flashes into harbour—shipped in 40 minutes purely in Three.js with zero 3D models using GPT-6.3 Astra and the world-taste skill. (1,562 likes on X)",
       "liveUrl": "https://starknightt.github.io/storm-run/",
       "sourceUrl": "https://github.com/StarKnightt/storm-run",
+      "postUrl": "https://x.com/prasenx/status/2131815679796052441",
+      "videoUrl": "https://video.twimg.com/amplify_video/2131814774266892288/vid/avc1/1920x1080/UD_kTI7lC9HTzJ86.mp4?tag=29",
       "coverImage": "https://raw.githubusercontent.com/StarKnightt/storm-run/master/checks/round-4/hero.jpg",
       "tags": [
         "Three.js",
         "Ocean",
         "Simulation",
-        "Open Source"
+        "Open Source",
+        "X/Twitter"
       ]
     },
     {

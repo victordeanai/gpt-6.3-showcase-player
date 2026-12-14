@@ -4,7 +4,7 @@ A curated, link-verified collection and interactive web player for **GPT-6.3 Ast
 
 ▶️ **Live Interactive Player (GitHub Pages):** https://victordeanai.github.io/gpt-6.3-showcase-player/
 
-> **Stats:** `94` curated showcases · `89` directly playable in the web player · Last verified `2026-12-13`
+> **Stats:** `95` curated showcases · `90` directly playable in the web player · Last verified `2026-12-13`
 
 ## Why a Showcase Player?
 
@@ -20,7 +20,7 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 - [✨ Apps (15)](#apps)
 - [🌐 Websites (8)](#websites)
 - [🎬 Short Films (13)](#short-films)
-- [🔥 X Viral (27)](#x-viral)
+- [🔥 X Viral (28)](#x-viral)
 - [📺 YouTube (8)](#youtube)
 - [🧩 Community (7)](#community)
 
@@ -129,6 +129,7 @@ GitHub/GitLab Markdown strips `<iframe>` and `<script>` tags for security, so ex
 | **Bohemian Rhapsody Recreated from a Single Beep** | Ethan+ (@ethanplusai) | `Direct Video` | GPT-6.3 Astra synthesizes an arrangement of Queen's Bohemian Rhapsody starting purely from a single beep tone, showcasing native audio and DSP mastery. (4,176 likes on X) | [Watch](https://x.com/ethanplusai/status/2132153524020502844) · [Video](https://video.twimg.com/amplify_video/2132153057488080896/vid/avc1/1920x1080/jvwKO2ZYzZBI7xKL.mp4?tag=29) |
 | **Formula Mindblown (One-Shot Three.js F1 Racing Game)** | Mindblown 🤯 (@mindblown_ai) | `Direct Video` | One-shot browser Formula racing game built purely with GPT-6.3 Astra and Three.js—no Unreal or Blender Cycles—playable live via external link. (2,348 likes on X) | [Watch](https://formula.mindblown.ai/) · [Details](https://x.com/mindblown_ai/status/2131832153688113499) · [Video](https://video.twimg.com/amplify_video/2131831967486197760/vid/avc1/2560x1440/T2kosC2jvmQIf1Bi.mp4?tag=29) |
 | **Car Mechanic Audio Diagnosis + 3D Failure Model** | atareh (@atareh) | `Direct Video` | Diagnoses a worn outer CV joint purely from raw car audio and generates an interactive 3D cutaway model illustrating the exact mechanical fault. (2,225 likes on X) | [Watch](https://x.com/atareh/status/2132229301802295714) · [Video](https://video.twimg.com/amplify_video/2132228375754543104/vid/avc1/1080x1080/A8NKbpRbSBIPnMrk.mp4?tag=29) |
+| **Entire Naruto Hidden Leaf Village Built in 7 Hours (木叶村 3D)** | el.cine (@EHuanglu) | `Direct Video` | GPT-6.3 Astra built the entire Naruto Hidden Leaf Village (Konoha) in 7 hours—full 3D architecture, streets, and Hokage Rock flythrough. (10,017 likes, 1.15M views on X) | [Watch](https://x.com/EHuanglu/status/2132033447434895560) · [Video](https://video.twimg.com/amplify_video/2132033344552738816/vid/avc1/1920x1080/n4e--mRuewtR7OPN.mp4?tag=29) |
 
 ## YouTube
 

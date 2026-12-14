@@ -25,7 +25,8 @@
         "Procedural",
         "Official",
         "Codex"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "metro-paris",
@@ -46,7 +47,8 @@
         "Transit",
         "Official",
         "Codex"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "the-bell-pond",
@@ -67,7 +69,8 @@
         "3D",
         "Official",
         "Codex"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "glass-armonica",
@@ -88,7 +91,8 @@
         "Shaders",
         "Official",
         "Codex"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "mouthful",
@@ -109,7 +113,8 @@
         "Playful",
         "Official",
         "Codex"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "moon-garden",
@@ -129,7 +134,8 @@
         "Animation",
         "Official",
         "Codex"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "bay",
@@ -149,7 +155,8 @@
         "Design Tool",
         "Official",
         "Codex"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "zupp",
@@ -168,7 +175,8 @@
         "Web Design",
         "Scroll Animation",
         "Official"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "petal-to-the-metal",
@@ -187,7 +195,8 @@
         "Web Design",
         "Editorial",
         "Official"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "pli-pli",
@@ -206,7 +215,8 @@
         "E-Commerce",
         "Web Design",
         "Official"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "lupo-loco",
@@ -225,7 +235,8 @@
         "Restaurant",
         "Web Design",
         "Official"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "coffee-sheep",
@@ -244,7 +255,8 @@
         "Web Design",
         "Brand",
         "Official"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "lido-luna",
@@ -263,7 +275,8 @@
         "Booking UI",
         "Web Design",
         "Official"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "the-plot-thickens",
@@ -282,7 +295,8 @@
         "Bookshop",
         "Typography",
         "Official"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "after-the-rain",
@@ -665,7 +679,8 @@
         "Game",
         "Atmospheric",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "maxifirtman-655506",
@@ -686,7 +701,8 @@
         "3D",
         "Game",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "deryatr-580220",
@@ -707,7 +723,8 @@
         "Simulation",
         "Aquarium",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "fal-309803",
@@ -728,7 +745,8 @@
         "3D",
         "Game",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "petergostev-349679",
@@ -749,7 +767,8 @@
         "C++",
         "Gallery",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "dereknee-175783",
@@ -852,7 +871,8 @@
         "Interactive",
         "Visual",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "nayuengin-068393",
@@ -1479,7 +1499,8 @@
         "WebGL",
         "Interactive",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "rsael-ashes-of-heaven-siege",
@@ -1559,7 +1580,8 @@
         "3D",
         "Single-File HTML",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "tokengremlin-shuto-edenfall",
@@ -1581,7 +1603,8 @@
         "WebGPU",
         "Single-File HTML",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "gokayfem-1000-glsl-shaders",
@@ -1711,7 +1734,8 @@
         "Naval Battle",
         "Interactive",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "mindblown-formula-threejs",
@@ -1755,7 +1779,8 @@
         "Interactive",
         "Pure Code",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "op7418-changfeng-guizang",
@@ -1777,7 +1802,8 @@
         "3D",
         "Game",
         "X/Twitter"
-      ]
+      ],
+      "iframeEmbeddable": false
     },
     {
       "id": "atareh-car-mechanic-audio-3d",

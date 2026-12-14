@@ -282,6 +282,19 @@
     showcaseGrid.appendChild(frag);
   }
 
+  function canEmbedLive(item) {
+    if (item.playMode !== "interactive" || !item.embeddable || item.iframeEmbeddable === false) {
+      return false;
+    }
+    try {
+      const host = new URL(item.liveUrl).hostname.toLowerCase();
+      if (host === "chatgpt.site" || host.endsWith(".chatgpt.site")) return false;
+    } catch {
+      return false;
+    }
+    return true;
+  }
+
   function playAtIndex(idx, { scrollIntoView = true } = {}) {
     if (!playQueue.length) return;
     const bounded = ((idx % playQueue.length) + playQueue.length) % playQueue.length;
@@ -291,10 +304,13 @@
     isPaused = false;
 
     // Choose initial view mode for this item
-    const hasLiveAndVideo = item.playMode === "interactive" && item.embeddable && Boolean(item.videoUrl);
+    const liveEmbeddable = canEmbedLive(item);
+    const hasLiveAndVideo = liveEmbeddable && Boolean(item.videoUrl);
     if (hasLiveAndVideo) {
       currentViewMode = preferMode === "video" ? "video" : "live";
-    } else if (item.playMode === "video") {
+    } else if (liveEmbeddable) {
+      currentViewMode = "live";
+    } else if (item.videoUrl) {
       currentViewMode = "video";
     } else {
       currentViewMode = "live";
@@ -308,9 +324,15 @@
   }
 
   function updateNowInfo(item) {
+    const liveEmbeddable = canEmbedLive(item);
     const mode = MODE_META[item.playMode] || MODE_META.external;
-    stageModePill.textContent = mode.label;
-    stageModePill.className = `mode-pill ${mode.className}`;
+    if (item.playMode === "interactive" && !liveEmbeddable && item.videoUrl) {
+      stageModePill.textContent = "Video · Live ↗";
+      stageModePill.className = `mode-pill ${MODE_META.video.className}`;
+    } else {
+      stageModePill.textContent = mode.label;
+      stageModePill.className = `mode-pill ${mode.className}`;
+    }
 
     nowTitle.textContent = item.title;
     nowAuthor.textContent = `${item.author} · ${item.category}`;
@@ -340,7 +362,7 @@
       openPostLink.classList.add("hidden");
     }
 
-    const hasBoth = item.playMode === "interactive" && item.embeddable && Boolean(item.videoUrl);
+    const hasBoth = liveEmbeddable && Boolean(item.videoUrl);
     viewSwitch.classList.toggle("hidden", !hasBoth);
     switchLiveBtn.classList.toggle("active", currentViewMode === "live");
     switchVideoBtn.classList.toggle("active", currentViewMode === "video");
@@ -398,7 +420,7 @@
     slideshowDurationMs = 0;
 
     // 1. Interactive Live App
-    if (item.playMode === "interactive" && item.embeddable && currentViewMode === "live") {
+    if (canEmbedLive(item) && currentViewMode === "live") {
       stageLoader.classList.remove("hidden");
       const iframe = document.createElement("iframe");
       iframe.src = item.liveUrl;
